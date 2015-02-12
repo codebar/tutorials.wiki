@@ -19,9 +19,7 @@
 *Ruby 1*
 
 * Not a codebar tutorial - ruby in 100 minutes. Very syntax heavy, without practical examples
-* Requires coach to make a call on which bits are important and which bits are not. E.g.:
-** symbols not easy to explain, and not well explained there. Is it important that a beginner does symbols on their first day?
-** passing a block into a function; this is tough to explain and the examples (gsub) aren't great
+* Requires coach to make a call on which bits are important and which bits are not. E.g.: (1) symbols not easy to explain, and not well explained there. Is it important that a beginner does symbols on their first day? (2) passing a block into a function; this is tough to explain and the examples (gsub) aren't great
 
 ### How well do tutorials as a format work? 
 
