@@ -33,8 +33,17 @@
 * PStore is never used in real life - is it a good thing to teach?
 * This tutorial is more like an extended exercise than a teaching exercise.
 
+*Ruby 5 - Object Oriented Ruby and Inheritance (part 2)*
+
+* One student really struggled with the class responsibilities in this one - I don't think the OO is quite right and the mixing of hashes and objects is confusing.
+
 ### How well do tutorials as a format work? 
 
-* No validation of understanding - e.g. people move on to one tutorial once they've finished it, rather than assessing whether they understand it
+* No validation of understanding - e.g. people move on to one tutorial once they've finished it, rather than assessing whether they understand it. I've seen students rush through without truly understanding quite a lot, and students themselves have noticed this.
 * The curve on the tutorials is quite harsh - doing 3 only on the information provided in 2 is difficult - in fact, some students choose to do 4/5 first so they keep learning in the same way, and learn objects which is useful.
+* There simply aren't enough tutorials.
 * Tendency to use copy/paste, rather than type, can be hard to prevent and a major barrier to learning. The coach needs to insist.
+
+### Other observations
+
+* Throughout the ruby tutorials, there is a conflict between learning code organisation and structure, learning ruby principles in the abstract, and learning computation and solving challenges. Eg, it's easy to spend a lot of time on structure, encapsulation etc which it's not easy for students to see the importance of, at the expense of doing computation pieces. I think it would be worth balancing these concerns throughout the tutorials, and also being mindful of which of these aspects of learning are the most important for beginners.
