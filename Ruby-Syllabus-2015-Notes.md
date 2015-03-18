@@ -47,3 +47,8 @@
 ### Other observations
 
 * Throughout the ruby tutorials, there is a conflict between learning code organisation and structure, learning ruby principles in the abstract, and learning computation and solving challenges. Eg, it's easy to spend a lot of time on structure, encapsulation etc which it's not easy for students to see the importance of, at the expense of doing computation pieces. I think it would be worth balancing these concerns throughout the tutorials, and also being mindful of which of these aspects of learning are the most important for beginners.
+
+## Notes from Kriszta
+
+* High level overview of how ruby is different to HTML/CSS/JS 
+
