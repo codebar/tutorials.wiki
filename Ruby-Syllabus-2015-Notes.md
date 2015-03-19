@@ -51,10 +51,11 @@
 ## Ideas
 
 * Replace Ruby #1 with a Codebar tutorial - covering some of the same material, keep focus on syntax
-* Have two streams for ruby - one guided set of tutorials with a common thread, and then additional exercises
-* The common thread should be web. Maybe take the output of the HTML tutorials and turn that into a dynamic site gradually?
+* Have two streams for ruby - one guided set of tutorials with a common thread ("Introduction"), and then additional exercises/topic areas
+* The Introduction thread could be web-based. Maybe take the output of the HTML tutorials and turn that into a dynamic site gradually?
 * Add tutorial on CSV parsing
 * Add tutorial on web scraping (advanced but a popular topic)
+* Add tutorial(s) on testing. Start by building a basic testing tool yourself, then graduate to Test::Unit?
 * Convert ruby 2/3 into a CLI-specific tutorial set.
 
 ## Notes from Kriszta
