@@ -48,6 +48,15 @@
 
 * Throughout the ruby tutorials, there is a conflict between learning code organisation and structure, learning ruby principles in the abstract, and learning computation and solving challenges. Eg, it's easy to spend a lot of time on structure, encapsulation etc which it's not easy for students to see the importance of, at the expense of doing computation pieces. I think it would be worth balancing these concerns throughout the tutorials, and also being mindful of which of these aspects of learning are the most important for beginners.
 
+## Ideas
+
+* Replace Ruby #1 with a Codebar tutorial - covering some of the same material, keep focus on syntax
+* Have two streams for ruby - one guided set of tutorials with a common thread, and then additional exercises
+* The common thread should be web. Maybe take the output of the HTML tutorials and turn that into a dynamic site gradually?
+* Add tutorial on CSV parsing
+* Add tutorial on web scraping (advanced but a popular topic)
+* Convert ruby 2/3 into a CLI-specific tutorial set.
+
 ## Notes from Kriszta
 
 * High level overview of how ruby is different to HTML/CSS/JS 
